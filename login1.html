@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Login Page</title>
+  <link rel="stylesheet" href="login1.css">
+  <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+<body>
+   <nav class="navbar">
+    <div class="navbar-container">
+        <input type="checkbox" name="" id="checkbox">
+        <div class="hamburger-lines">
+            <span class="line line1"></span>
+            <span class="line line2"></span>
+            <span class="line line3"></span>
+        </div>
+
+         <ul class="menu-items">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.php">Shop</a></li>
+            
+            <li><a href="contact.html">About</a></li>
+            <li><a href="pro_upload.html">Upload</a></li>
+	    <li><a href="login1.html">Login</a></li>
+	    <li><a href="profile.php"><i class="fa-solid fa-user"></i></a><li>
+
+        </ul>
+
+        <div class="logo">
+            <img src="crafthublogo2.jpg" alt="CraftHub Logo" class="logo-img">
+        </div>
+        <form class="search-bar" action="search_results.php" method="post">
+            <input type="text" name="query" placeholder="Search..." aria-label="Search">
+        </form>
+    </div>
+</nav>
+
+ <div class="mainbody">
+  <div class="login-container">
+    <div class="login-box">
+      <h2>Login</h2>
+      <form action="login_validation.php" method="post">
+        <div class="input-group">
+          <input type="text" name="username" required>
+          <label>Username</label>
+        </div>
+        <div class="input-group">
+          <input type="password" name="password" required>
+          <label>Password</label>
+        </div>
+        <button type="submit" class="btn" onclick="shoppage" >Login</button>
+        <div class="links">
+          <a href="#">Forgot Password?</a>
+          <a href="signup1.html">Sign Up</a>
+        </div>
+      </form>
+    </div>
+  </div>
+ </div>
+</body>
+</html>

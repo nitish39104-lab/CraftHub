@@ -1,0 +1,23 @@
+ML - Training models
+
+Supervised learning:
+	Supervised learning models can make predictions after seeing lots of data with the correct answers and then discovering the connections between the elements in the data that produce 	the correct answers.
+	Eg: Regression model-Outputs a number
+
+Classification model:
+	-predict a likelihood of a situation to happen
+	=>Two groups
+	-Binary classification(Only two Outputs)
+	-Multi class classification(More than two Outputs)
+
+Unsupervised Learning:
+	Unsupervised learning models make predictions by being given data that does not contain any correct answers. An unsupervised learning model's goal is to identify meaningful patterns 	among the data. In other words, the model has no hints on how to categorize each piece of data, but instead it must infer its own rules.
+	Eg: Employs a technique called technique
+
+Reinforcement learning
+	Reinforcement learning models make predictions by getting rewards or penalties based on actions performed within an environment. A reinforcement learning system generates a policy 	hat defines the best strategy for getting the most rewards.
+
+	einforcement learning is used to train robots to perform tasks, like walking around a room, and software programs like AlphaGo to play the game of Go.
+
+
+

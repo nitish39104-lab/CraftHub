@@ -1,0 +1,177 @@
+<?php
+session_start();
+$isLoggedIn = isset($_SESSION['user_id']); // Check if the user is logged in
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+<body>
+ <?php
+session_start();
+$isLoggedIn = isset($_SESSION['user_id']); // Check if user_id is set in the session
+?>
+
+<nav class="navbar">
+    <div class="navbar-container">
+        <input type="checkbox" name="" id="checkbox">
+        <div class="hamburger-lines">
+            <span class="line line1"></span>
+            <span class="line line2"></span>
+            <span class="line line3"></span>
+        </div>
+        <ul class="menu-items">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.php">Shop</a></li>
+            <li><a href="contact.html">About</a></li>
+            <li><a href="pro_upload.html">Upload</a></li>
+	     <?php if (!$isLoggedIn): ?>
+                <!-- Show Login if user is not logged in -->
+                <li><a href="login1.html">Login</a></li>
+            <?php else: ?>
+                <!-- Show Profile if user is logged in -->
+                <li><a href="profile.php"><i class="fa-solid fa-user"></i> </a></li>
+            <?php endif; ?>
+        </ul>
+
+        <div class="logo">
+            <img src="crafthublogo2.jpg" alt="CraftHub Logo" class="logo-img">
+        </div>
+        <form class="search-bar" action="search_results.php" method="post">
+            <input type="text" name="query" placeholder="Search..." aria-label="Search">
+        </form>
+    </div>
+</nav>
+
+
+</div>
+    <section id="contact">
+        <div class="contact container">
+        <div class="map">
+            <header class="about-header">
+
+                <h1>About Artisan Hub</h1>
+                <p>Connecting Artisans with the World</p>
+            </header>
+        
+            <section class="about-section">
+                <div class="container">
+		<br>
+                    <h2>Who We Are</h2>
+                    <p>
+                        Welcome to **CraftHub**, a vibrant online marketplace dedicated to connecting skilled artisans with customers who value creativity, craftsmanship, and uniqueness. We believe in celebrating the beauty of handmade and custom-designed items, providing a platform for artisans to showcase their talents and share their stories with the world.
+                    </p>
+                    
+                </div>
+            </section>
+
+		<br>
+        
+            <section class="mission-section">
+                <div class="container">
+                    <h2>Our Mission</h2>
+                    <p>
+                        At Craft Hub, our mission is to empower artisans by offering them a global stage to sell their handcrafted items, from intricate jewelry and home decor to bespoke art pieces and fashion. By connecting artisans with customers, we foster a community where creativity thrives, and stories come to life through beautifully crafted products.
+                    </p>
+                </div>
+            </section>
+        
+		<br>
+
+            <section class="how-it-works">
+                <div class="container">
+                    <h2>How It Works</h2>
+                    <ol>
+                        <li><strong>Artisan Registration:</strong> Artisans can create an account, set up their profile, and showcase their unique products.</li>
+                        <li><strong>Product Upload:</strong> Easily upload images and descriptions of items for sale with intuitive tools.</li>
+                        <li><strong>Customer Shopping:</strong> Customers browse the marketplace, find exclusive items, and purchase directly from artisans.</li>
+                        <li><strong>Secure Transactions:</strong> All purchases are processed securely to protect both artisans and customers.</li>
+                    </ol>
+                </div>
+            </section>
+        
+		<br>
+
+            <section class="values-section">
+                <div class="container">
+                    <h2>Our Values</h2>
+                    <ul>
+                        <li><strong>Creativity:</strong> Celebrating the unique talents of artisans from all corners of the world.</li>
+                        <li><strong>Sustainability:</strong> Encouraging eco-friendly practices and the use of sustainable materials.</li>
+                        <li><strong>Empowerment:</strong> Providing artisans with tools, resources, and a global audience to grow their businesses.</li>
+                        <li><strong>Community:</strong> Building a vibrant network of creators and customers who value craftsmanship.</li>
+                    </ul>
+                </div>
+            </section>
+        
+        </div>
+        <form action="https://formspree.io/f/xzbowpjq" method="POST">
+            <div class="form">
+                <div class="form-txt">
+                    <h4>INFORMATION</h4>
+                    <h1>Contact Us</h1>
+                   <span>As a platform dedicated to showcasing creativity and craftsmanship, <br> we prioritize quality and attention to detail in every aspect of our work.</span>
+
+                    <h3>India</h3>
+                    <p>Nadergul</p>
+                    <p>Near Gym Building<br>500074</p>
+
+                    <p>Hyderabad</p>
+                    <h3>Telangana</h3>
+                </div>
+                <div class="form-details">
+                    <input type="text" name="name" id="name" placeholder="Name" required>
+                    <input type="email" name="email" id="email" placeholder="Email" required>
+                    <textarea name="message" id="message" cols="52" rows="7" placeholder="Message" required></textarea>
+                    <button>SEND MESSAGE</button>
+                </div>
+            </div>
+        </form>
+    </div>
+    </section>
+    <footer>
+        <div class="footer-container container">
+            <div class="content_1">
+                <img src="https://i.postimg.cc/htGyQ4JB/footer-logo.png" alt="logo">
+                <p>The customer is at the heart of our<br>unique business model, which includes<br>design.</p>
+                <img src="https://i.postimg.cc/Nj9dgJ98/cards.png" alt="cards">
+            </div>
+            <div class="content_2">
+                <h4>SHOPPING</h4>
+                <a href="#sellers">Clothing Store</a>
+                <a href="#sellers">Trending Shoes</a>
+                <a href="#sellers">Accessories</a>
+                <a href="#sellers">Sale</a>
+            </div>
+            <div class="content_3">
+                <h4>SHOPPING</h4>
+                <a href="./contact.html">Contact Us</a>
+                <a href="https://payment-method-sb.netlify.app/" target="_blank">Payment Method</a>
+                <a href="https://delivery-status-sb.netlify.app/" target="_blank">Delivery</a>
+                <a href="https://codepen.io/sandeshbodake/full/Jexxrv" target="_blank">Return and Exchange</a>
+            </div>
+            <div class="content_4">
+                <h4>NEWLETTER</h4>
+                <p>Be the first to know about new<br>arrivals, look books, sales & promos!</p>
+                <div class="f-mail">
+                    <input type="email" placeholder="Your Email">
+                    <i class='bx bx-envelope'></i>
+                </div>
+                <hr>
+            </div>
+        </div>
+        <div class="f-design">
+            <div class="f-design-txt container">
+               
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

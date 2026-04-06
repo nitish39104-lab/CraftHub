@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Upload Page</title>
+  <link rel="stylesheet" href="pro_upload.css">
+  <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <div class="navbar-container">
+        <input type="checkbox" name="" id="checkbox">
+        <div class="hamburger-lines">
+            <span class="line line1"></span>
+            <span class="line line2"></span>
+            <span class="line line3"></span>
+        </div>
+          <ul class="menu-items">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.php">Shop</a></li>
+            <li><a href="contact.html">About</a></li>
+            <li><a href="pro_upload.html">Upload</a></li>
+            <li><a href="login1.html">Login</a></li>
+
+	    <li><a href="profile.php"><i class="fa-solid fa-user"></i></a><li>
+        </ul>
+
+        <div class="logo">
+            <img src="crafthublogo2.jpg" alt="CraftHub Logo" class="logo-img">
+        </div>
+           </div>
+</nav>
+
+<div class="mainbody">
+  <div class="container">
+    <h1>Upload Your Product</h1>
+    <form action="pro_upload.php" method="post" enctype="multipart/form-data">
+      <label for="product-name">Product Name:</label>
+      <input type="text" id="product-name" name="productName" placeholder="Enter product name" required>
+
+      <label for="price">Price (&#8377):</label>
+      <input type="number" id="price" name="price" placeholder="Enter product price" required>
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+      <label for="address">Address:</label>
+      <textarea id="address" name="address" placeholder="Enter your address" rows="4" required></textarea>
+
+      <label for="description">Product Description:</label>
+      <textarea id="description" name="description" placeholder="Provide a detailed description of the product" rows="5" required></textarea>
+
+      <label for="date-upload">Date of Upload:</label>
+      <input type="date" id="date-upload" name="dateOfUpload" required>
+
+      <label for="image-upload">Product Image:</label>
+      <input type="file" id="image-upload" name="productImage" accept="image/*" required>
+
+      <button type="submit">Submit Product</button>
+    </form>
+  </div>
+</div>
+</body>
+</html>

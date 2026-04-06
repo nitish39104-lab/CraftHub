@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Items</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Search Items</h1>
+        <!-- Search Form -->
+        <form id="searchForm">
+            <div class="form-group">
+                <label for="searchQuery">Enter Product Name:</label>
+                <input type="text" id="searchQuery" name="searchQuery" placeholder="Search for products..." required>
+            </div>
+            <button type="submit">Search</button>
+        </form>
+
+        <!-- Results Section -->
+        <div id="results" class="results">
+            <!-- Search results will be displayed here dynamically -->
+        </div>
+    </div>
+
+    <script>
+        // JavaScript for handling search functionality
+        document.getElementById('searchForm').addEventListener('submit', function (event) {
+            event.preventDefault(); // Prevent page reload
+            const query = document.getElementById('searchQuery').value.trim();
+
+            // Simulated search logic
+            const items = [
+                { name: "Laptop", price: "$899", description: "High-performance laptop" },
+                { name: "Smartphone", price: "$599", description: "Latest smartphone with 5G" },
+                { name: "Headphones", price: "$199", description: "Noise-cancelling headphones" }
+            ];
+
+            const results = items.filter(item => item.name.toLowerCase().includes(query.toLowerCase()));
+            const resultsContainer = document.getElementById('results');
+            resultsContainer.innerHTML = ''; // Clear previous results
+
+            if (results.length > 0) {
+                results.forEach(item => {
+                    const resultItem = document.createElement('div');
+                    resultItem.classList.add('result-item');
+                    resultItem.innerHTML = `
+                        <h2>${item.name}</h2>
+                        <p>Price: ${item.price}</p>
+                        <p>${item.description}</p>
+                    `;
+                    resultsContainer.appendChild(resultItem);
+                });
+            } else {
+                resultsContainer.innerHTML = '<p>No items found.</p>';
+            }
+        });
+    </script>
+</body>
+</html>
